@@ -7,6 +7,9 @@ const createCsvWriter = require("csv-writer").createObjectCsvWriter;
 const app = express();
 app.use(bodyParser.json());
 
+const PORT = process.env.PORT || 8000;
+
+
 // CSV path
 const CSV_PATH = "./maintenance.csv";
 const LOG_PATH = "./requests.log";
@@ -115,7 +118,8 @@ app.delete("/mw/:partner", async (req, res) => {
   res.json({ success: true, deleted: partner });
 });
 
-app.listen(5000, () => {
-  console.log("MW Service running on port 5000");
+app.listen(PORT, () => {
+  console.log("MW Service running on port " + PORT);
 });
+
 
