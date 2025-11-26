@@ -1,0 +1,4 @@
+PartnerName,ReceiverCountry,StartTime,EndTime,IsActive,Description
+TESTBANK,US,2025-11-26 10:00,2025-11-26 11:00,true,123
+TESTBANK,US,2025-11-26 10:00,2025-11-26 11:00,true,123
+YESB,MN,2019-08-18 04:01,2030-08-18 12:45,true,KUB-12335

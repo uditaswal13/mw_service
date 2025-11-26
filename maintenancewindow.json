@@ -1,0 +1,849 @@
+{
+	"id": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+	"uid": "0-38c3dfa8-d99a-4415-9a37-8f819035710b",
+	"name": "maintenancewindow",
+	"description": null,
+	"auth": null,
+	"events": null,
+	"variables": [],
+	"order": [],
+	"folders_order": [
+		"dd6822cd-63dc-4628-8238-85c0193bd910",
+		"f1623ef0-59ec-4649-90af-c210a9228150",
+		"ac4cf105-7d04-4475-b548-ef4a58e19a6d",
+		"9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7"
+	],
+	"protocolProfileBehavior": {},
+	"createdAt": "2021-11-30T18:50:52.488Z",
+	"folders": [
+		{
+			"id": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"uid": "0-dd6822cd-63dc-4628-8238-85c0193bd910",
+			"name": "dev",
+			"description": null,
+			"auth": null,
+			"events": null,
+			"collection": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folder": null,
+			"order": [
+				"bde373b6-cefb-4380-96ba-ef2833d12ead",
+				"30fda863-4465-47e4-85bf-418e9dd5ba8e",
+				"5808dc3e-3a35-4104-b260-6a028a9f5125",
+				"f6477b10-a717-4ce6-84c5-353fd56dfced",
+				"429815a4-b10f-44da-ac73-b2d68e566d1c",
+				"3e57028d-1b9a-49f5-b3fe-4660fda7160f"
+			],
+			"folders_order": [],
+			"owner": "0",
+			"protocolProfileBehavior": {},
+			"createdAt": "2021-11-30T18:50:52.488Z",
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folderId": "dd6822cd-63dc-4628-8238-85c0193bd910"
+		},
+		{
+			"id": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"uid": "0-9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"name": "prod",
+			"description": null,
+			"auth": null,
+			"events": null,
+			"collection": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folder": null,
+			"order": [
+				"e2c33578-ce35-46cd-a870-cfc929144849",
+				"4a187480-c653-47d7-b2ee-1b1795ff13a0",
+				"a4280c7a-fc3d-4f76-b9e7-4ff7de596b99",
+				"3325b4c9-997f-4cd9-9d8a-68a21bc444de",
+				"2f986f57-0735-4d75-afbb-abc94c491a74"
+			],
+			"folders_order": [],
+			"owner": "0",
+			"protocolProfileBehavior": {},
+			"createdAt": "2021-11-30T18:50:52.488Z",
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folderId": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7"
+		},
+		{
+			"id": "f1623ef0-59ec-4649-90af-c210a9228150",
+			"uid": "0-f1623ef0-59ec-4649-90af-c210a9228150",
+			"name": "qa",
+			"description": null,
+			"auth": null,
+			"events": null,
+			"collection": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folder": null,
+			"order": [
+				"1b260d4d-5a7d-4926-9abb-70618d8bf56f",
+				"35c64ef0-8a91-4a3e-8c65-a2cc336c3ab8",
+				"6b4aafd4-2d55-4c55-bd74-6f54253f9725"
+			],
+			"folders_order": [],
+			"owner": "0",
+			"protocolProfileBehavior": {},
+			"createdAt": "2021-11-30T18:50:52.488Z",
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folderId": "f1623ef0-59ec-4649-90af-c210a9228150"
+		},
+		{
+			"id": "ac4cf105-7d04-4475-b548-ef4a58e19a6d",
+			"uid": "0-ac4cf105-7d04-4475-b548-ef4a58e19a6d",
+			"name": "uat",
+			"description": null,
+			"auth": null,
+			"events": null,
+			"collection": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folder": null,
+			"order": [
+				"58bee56e-4f98-4812-b56f-d711decf87b1",
+				"c3618d5b-f3e6-4ddc-a5cc-19a488fd320e"
+			],
+			"folders_order": [],
+			"owner": "0",
+			"protocolProfileBehavior": {},
+			"createdAt": "2021-11-30T18:50:52.488Z",
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"folderId": "ac4cf105-7d04-4475-b548-ef4a58e19a6d"
+		}
+	],
+	"requests": [
+		{
+			"id": "1b260d4d-5a7d-4926-9abb-70618d8bf56f",
+			"uid": "0-1b260d4d-5a7d-4926-9abb-70618d8bf56f",
+			"name": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/qa/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"url": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/qa/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "03q02kqzf3"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6InEwRzZfUEJnclU0WTg4OEh4OWpDRnQtNG0zTSIsInBpLmF0bSI6IjNiYjUifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJKTkNnUGZpb25LcnJJSEJaY3JVQWxnVVc2VnhxVWg3MktnMFl2N2twcnN6bmdWIiwiYXVkIjoiYXBpOi8vd3UtdXMtcWEiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hNDZpZzhlcWdORHllT3YxZDciLCJpYXQiOjE2ODkyNjYzNjUsImNpZCI6IjBvYTQ2aWc4ZXFnTkR5ZU92MWQ3IiwiZXhwIjoxNjg5MjY5OTY1fQ.YngNd30GDQFPpJdAEUBuLLDlBUWoTQNMwzjqdaBgxHXh-MUe15fc5si2UrKEsCmlL11sf9Qd7KrNIovJlO-SaWUKJk8d3RqKSa7lrovshWf6aNbjBpPKDVL3l64895yLFyEETbCbN1A8OEJ4QKDUfWzNRj13MiMCyb2NerlqvL4J53YAxAWgSOPG0UN-80YLSfr9h1cQWT_i1owcymviGCcyqNUztgoVWxDVB7geXXnN7X6Zf8T7E8FhCnG4bYmiRA0wvB98S0vQMeijn2IjcFiaxEhsBFapAs0F6IOJnWQ5CmYdJKJwEv3VYyyuvB2Y14O6FitUPskX_4y8ktiZCA"
+				}
+			],
+			"method": "PUT",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "f1623ef0-59ec-4649-90af-c210a9228150",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n  \"contextTransaction\": {\n    \"idTx\": \"string\",\n    \"idUser\": \"string\"\n  },\n  \"data\": {\n        \"mwId\": 6,\n        \"receiverCountryCode\": \"MN\",\n        \"startDateTime\": \"2019-08-18 04:01\",\n        \"endDateTime\": \"2030-08-18 12:45\",\n        \"partnerName\": \"YESB\",\n        \"description\": \"KUB-12335\"\n        \n    },\n  \"attributes\": [\n    {\n      \"name\": \"string\",\n      \"value\": \"string\"\n    }\n  ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk\nx-apigw-api-id: 03q02kqzf3\nAuthorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6InEwRzZfUEJnclU0WTg4OEh4OWpDRnQtNG0zTSIsInBpLmF0bSI6IjNiYjUifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJKTkNnUGZpb25LcnJJSEJaY3JVQWxnVVc2VnhxVWg3MktnMFl2N2twcnN6bmdWIiwiYXVkIjoiYXBpOi8vd3UtdXMtcWEiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hNDZpZzhlcWdORHllT3YxZDciLCJpYXQiOjE2ODkyNjYzNjUsImNpZCI6IjBvYTQ2aWc4ZXFnTkR5ZU92MWQ3IiwiZXhwIjoxNjg5MjY5OTY1fQ.YngNd30GDQFPpJdAEUBuLLDlBUWoTQNMwzjqdaBgxHXh-MUe15fc5si2UrKEsCmlL11sf9Qd7KrNIovJlO-SaWUKJk8d3RqKSa7lrovshWf6aNbjBpPKDVL3l64895yLFyEETbCbN1A8OEJ4QKDUfWzNRj13MiMCyb2NerlqvL4J53YAxAWgSOPG0UN-80YLSfr9h1cQWT_i1owcymviGCcyqNUztgoVWxDVB7geXXnN7X6Zf8T7E8FhCnG4bYmiRA0wvB98S0vQMeijn2IjcFiaxEhsBFapAs0F6IOJnWQ5CmYdJKJwEv3VYyyuvB2Y14O6FitUPskX_4y8ktiZCA\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "2f986f57-0735-4d75-afbb-abc94c491a74",
+			"uid": "0-2f986f57-0735-4d75-afbb-abc94c491a74",
+			"name": "fetch f5 eks nv",
+			"url": "https://api-pymt-apn.digitalprod.cloud.wuintranet.net/PROD/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "ocdqpfvzqj"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoiUE5GemlPZ254cEtsUGJCdGsyRDd6aWNnd1o0ekJGMEkzU2dLUGRoS244RjNCRSIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4OTUxMywiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3OTMxMTN9.NeFN23xiay7eig_hoEcc8U9kfTtuQC89gg7Kf1wjjhaukfeS3Eqcn7Q6VxywVw7zA-JGk5MhxG23pLeWTUYj1qTZmYg-5hEOBA34zmxiAPIXL1jtPF2QM7nA9vhGP6HES5slBCxoOXbl9TgyrpP02Gvk_8dj8K6OM0GYXTQa5mA54mACMtcbBAE17kWx9-R2VD3XJADZ6pfGwU4B52gkIjegxMsTr6uxuh7meg80QVkasltA39-wEt9Nc_JVxqo_Sj6nQdYT0piuEeFBOV0djl0gF9T0CbFRTY-xIc2C7XuF9olPPvvkM28oUOw_ZNWtgKCragdS8XFc-mLyFz7S_w"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"receiverCountryCode\": \"CU\",\n        \"partnerName\": \"ORBIT\",\n\t   \t\"startDateTime\": \"2023-04-02 11:45\",\n\t\t\"endDateTime\": \"2023-12-02 11:45\"\n\n       \n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1\nx-apigw-api-id: ocdqpfvzqj\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoiUE5GemlPZ254cEtsUGJCdGsyRDd6aWNnd1o0ekJGMEkzU2dLUGRoS244RjNCRSIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4OTUxMywiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3OTMxMTN9.NeFN23xiay7eig_hoEcc8U9kfTtuQC89gg7Kf1wjjhaukfeS3Eqcn7Q6VxywVw7zA-JGk5MhxG23pLeWTUYj1qTZmYg-5hEOBA34zmxiAPIXL1jtPF2QM7nA9vhGP6HES5slBCxoOXbl9TgyrpP02Gvk_8dj8K6OM0GYXTQa5mA54mACMtcbBAE17kWx9-R2VD3XJADZ6pfGwU4B52gkIjegxMsTr6uxuh7meg80QVkasltA39-wEt9Nc_JVxqo_Sj6nQdYT0piuEeFBOV0djl0gF9T0CbFRTY-xIc2C7XuF9olPPvvkM28oUOw_ZNWtgKCragdS8XFc-mLyFz7S_w\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "30fda863-4465-47e4-85bf-418e9dd5ba8e",
+			"uid": "0-30fda863-4465-47e4-85bf-418e9dd5ba8e",
+			"name": "fetch",
+			"url": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/json",
+					"type": "text"
+				},
+				{
+					"key": "x-api-key",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2",
+					"type": "text"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"value": "l8qeeu4oik",
+					"type": "text"
+				},
+				{
+					"key": "Authorization",
+					"value": "Bearer eyJraWQiOiJZSUxZR0hCSEN1dXR1M1BlM05FczRfc0VydjNfMzBxUVd0ZF9ZUU5lM2I4IiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkVwTktWQU1XVkhnRUxfQmhZMHVBNE9xMGxaeFVZdHRrXzFfaHI1QV9DbkUiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLXNhbmRib3gud2VzdGVybnVuaW9uLmNvbS9vYXV0aDIvYXVzbTN3cHQ1SHlLd1dTbXkxZDYiLCJhdWQiOiJhcGk6Ly93dS11cy1kZXYiLCJpYXQiOjE2MzY2NDQzNTMsImV4cCI6MTYzNjY0Nzk1MywiY2lkIjoiMG9hMWFvbzBqbWZrYk9aRlkxZDciLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWFvbzBqbWZrYk9aRlkxZDcifQ.ANDVPc2HQOcaR5pDoQ3IsN4CXJSjrfccBcMA4nBO5ynJGIFZnL1YVf8iXpEaYjdyu-sVwH8C4mQy2mTLg2QQEzYSGID4RS4N5B8Qi4UU5uXjcxD_oHW02wxxEVqkYpgVY4YDdzFltxsgDf12VEJsk6ycj4T8zJJaTLXViGWwixnv7uqyiZpa0Wm4YKlxs_J32iLhWFtugyn6uber2d1XmOyEjyJ8D4j9SnP1RKuntMg3mK1xDTuzdwAPhY7k7sUOpdt6MH5fk5f3iG_oxNE9MjOvFnwJynaBiDn0PhDG2PK8ClSDy7YZiSNCPjVgOcgJxt67t4w79tI-2Oj-IGknEg",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"receiverCountryCode\": \"TH\",\n        \"partnerName\": \"VISA\"\n       \n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: Bearer eyJraWQiOiJZSUxZR0hCSEN1dXR1M1BlM05FczRfc0VydjNfMzBxUVd0ZF9ZUU5lM2I4IiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkVwTktWQU1XVkhnRUxfQmhZMHVBNE9xMGxaeFVZdHRrXzFfaHI1QV9DbkUiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLXNhbmRib3gud2VzdGVybnVuaW9uLmNvbS9vYXV0aDIvYXVzbTN3cHQ1SHlLd1dTbXkxZDYiLCJhdWQiOiJhcGk6Ly93dS11cy1kZXYiLCJpYXQiOjE2MzY2NDQzNTMsImV4cCI6MTYzNjY0Nzk1MywiY2lkIjoiMG9hMWFvbzBqbWZrYk9aRlkxZDciLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWFvbzBqbWZrYk9aRlkxZDcifQ.ANDVPc2HQOcaR5pDoQ3IsN4CXJSjrfccBcMA4nBO5ynJGIFZnL1YVf8iXpEaYjdyu-sVwH8C4mQy2mTLg2QQEzYSGID4RS4N5B8Qi4UU5uXjcxD_oHW02wxxEVqkYpgVY4YDdzFltxsgDf12VEJsk6ycj4T8zJJaTLXViGWwixnv7uqyiZpa0Wm4YKlxs_J32iLhWFtugyn6uber2d1XmOyEjyJ8D4j9SnP1RKuntMg3mK1xDTuzdwAPhY7k7sUOpdt6MH5fk5f3iG_oxNE9MjOvFnwJynaBiDn0PhDG2PK8ClSDy7YZiSNCPjVgOcgJxt67t4w79tI-2Oj-IGknEg\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "3325b4c9-997f-4cd9-9d8a-68a21bc444de",
+			"uid": "0-3325b4c9-997f-4cd9-9d8a-68a21bc444de",
+			"name": "Create OH",
+			"url": "https://vpce-003fb17e40d9a312b-jmq52a0d.execute-api.us-east-2.vpce.amazonaws.com/PROD/v1/pymtprtl/apn/services/delivery/maintenancewindow",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "1qcrcvf8hf"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJraWQiOiJBcUFJWElHVl9ieTFOSS1nX1hpNVJZVXRxa053ZmhJb0h3SmVKRjM1NjAwIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjJZNF8xQnVsM18zd3hWRW00aGVuVnJSTjVqMzFyUHIzM2JrcmpxaUl2NFEiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLndlc3Rlcm51bmlvbi5jb20vb2F1dGgyL2F1c3dhcWc3MzI0cmZrM1daNWQ2IiwiYXVkIjoiYXBpOi8vd3UtdXMtcHJvZCIsImlhdCI6MTYzNTk2MjE5NiwiZXhwIjoxNjM1OTY1Nzk2LCJjaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyJ9.MsL2xeTXSOhK3xyfj2AOyUBxDEXicTXQ7DXSCrgA4jaiU9sAQu9uvAahX-PApzuGd8HXDbB-cEoO4BfPtTpD2VYXRVvezRWG43Dq3BrtqPUX2B9NTdg8RlGZmGIDVlh6hzaTtodiYm_i8TRpVgZ3EZULnNmIYhX0S8ZK8iqDPgw4qmg2Ah8-RxoMYLyBRh9n3gQrKV8ZoUjLnpU4F0E_dDTUQlthNWatGbTjsVU1zTLyrmoJ5aUtMXQ_N8I00zM5r66RERwggLERra1T6_kufEfmU02TD_1ETSzb4RA6C-TdSJBHGbWrst2-vyT8NeIH_ipSXU-e-eKiir4e8j7Ncw"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"12345\",\n        \"idUser\": \"PAYOUT\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2021-11-03 11:45\",\n        \"endDateTime\": \"2021-11-04 11:45\",\n        \"partnerName\": \"VISA\",\n        \"deliveryService\": \"200\",\n        \"description\": \"KUB-12345\",\n        \"isActive\": false\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1\nx-apigw-api-id: 1qcrcvf8hf\nAuthorization: eyJraWQiOiJBcUFJWElHVl9ieTFOSS1nX1hpNVJZVXRxa053ZmhJb0h3SmVKRjM1NjAwIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjJZNF8xQnVsM18zd3hWRW00aGVuVnJSTjVqMzFyUHIzM2JrcmpxaUl2NFEiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLndlc3Rlcm51bmlvbi5jb20vb2F1dGgyL2F1c3dhcWc3MzI0cmZrM1daNWQ2IiwiYXVkIjoiYXBpOi8vd3UtdXMtcHJvZCIsImlhdCI6MTYzNTk2MjE5NiwiZXhwIjoxNjM1OTY1Nzk2LCJjaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyJ9.MsL2xeTXSOhK3xyfj2AOyUBxDEXicTXQ7DXSCrgA4jaiU9sAQu9uvAahX-PApzuGd8HXDbB-cEoO4BfPtTpD2VYXRVvezRWG43Dq3BrtqPUX2B9NTdg8RlGZmGIDVlh6hzaTtodiYm_i8TRpVgZ3EZULnNmIYhX0S8ZK8iqDPgw4qmg2Ah8-RxoMYLyBRh9n3gQrKV8ZoUjLnpU4F0E_dDTUQlthNWatGbTjsVU1zTLyrmoJ5aUtMXQ_N8I00zM5r66RERwggLERra1T6_kufEfmU02TD_1ETSzb4RA6C-TdSJBHGbWrst2-vyT8NeIH_ipSXU-e-eKiir4e8j7Ncw\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "35c64ef0-8a91-4a3e-8c65-a2cc336c3ab8",
+			"uid": "0-35c64ef0-8a91-4a3e-8c65-a2cc336c3ab8",
+			"name": "f5 qa",
+			"url": "https://api-pymt-apn.qa.digitalnonprod.cloud.wuintranet.net/qa/v1/pymtprtl/apn/services/delivery/maintenancewindow",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "03q02kqzf3"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IktkREFkemc2aDlaWUllaEhPQ1ZqZGViRG9tcyIsInBpLmF0bSI6IjNiYjUifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJmb0VPWnpCTjhXenBwcEVRQVp5WVdSZklSbFNnRTB2aUFzRnFnYWJ3ckxVY0Y3IiwiYXVkIjoiYXBpOi8vd3UtdXMtcWEiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWN6anZkdm5kMXptZ1cxZDciLCJpYXQiOjE2OTcxNDMwNTgsImNpZCI6IjBvYTFjemp2ZHZuZDF6bWdXMWQ3IiwiZXhwIjoxNjk3MTQ2NjU4fQ.U7nArBhc7T9GPZm70lycmKfFGIzy-j-R38YP9i3c4WLn7I8D2Z5D0oS0rF4QRwT8qedLFKuuwcSDqcYr3jnLunp-CrbJ0OzRjgh7779fNek3U-cvhZs1UdeNSLin1nDmAcR7j4pgLHkbqah4J3eY5Ja3tEZeJzLGX3HTZiTtZeGreZk_DToTWoaVhg-N12dNzEjNs6usR6YYoM46ts47g_Waty10iNvCQtC0pwzcJZC5CuJ2Wjvq9AMTSQG7IFRD2ejj7Q8k_LLfohtUx1qCKY4MzZE4W36ldlhMS4eNBnmpMi5N59hl9vHSHXcG1pQDUNwPyp2oEHWbzkpaHVzxgg"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "f1623ef0-59ec-4649-90af-c210a9228150",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n  \"contextTransaction\": {\n    \"idTx\": \"string\",\n    \"idUser\": \"string\"\n  },\n  \"data\": {\n        \"mwId\": 6,\n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2024-04-02 11:45\",\n        \"endDateTime\": \"2024-12-02 11:45\",\n        \"partnerName\": \"VISA\",\n        \"description\": \"KUB-12335\",\n        \"isActive\": true\n    },\n  \"attributes\": [\n    {\n      \"name\": \"string\",\n      \"value\": \"string\"\n    }\n  ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk\nx-apigw-api-id: 03q02kqzf3\nAuthorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IktkREFkemc2aDlaWUllaEhPQ1ZqZGViRG9tcyIsInBpLmF0bSI6IjNiYjUifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJmb0VPWnpCTjhXenBwcEVRQVp5WVdSZklSbFNnRTB2aUFzRnFnYWJ3ckxVY0Y3IiwiYXVkIjoiYXBpOi8vd3UtdXMtcWEiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWN6anZkdm5kMXptZ1cxZDciLCJpYXQiOjE2OTcxNDMwNTgsImNpZCI6IjBvYTFjemp2ZHZuZDF6bWdXMWQ3IiwiZXhwIjoxNjk3MTQ2NjU4fQ.U7nArBhc7T9GPZm70lycmKfFGIzy-j-R38YP9i3c4WLn7I8D2Z5D0oS0rF4QRwT8qedLFKuuwcSDqcYr3jnLunp-CrbJ0OzRjgh7779fNek3U-cvhZs1UdeNSLin1nDmAcR7j4pgLHkbqah4J3eY5Ja3tEZeJzLGX3HTZiTtZeGreZk_DToTWoaVhg-N12dNzEjNs6usR6YYoM46ts47g_Waty10iNvCQtC0pwzcJZC5CuJ2Wjvq9AMTSQG7IFRD2ejj7Q8k_LLfohtUx1qCKY4MzZE4W36ldlhMS4eNBnmpMi5N59hl9vHSHXcG1pQDUNwPyp2oEHWbzkpaHVzxgg\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "3e57028d-1b9a-49f5-b3fe-4660fda7160f",
+			"uid": "0-3e57028d-1b9a-49f5-b3fe-4660fda7160f",
+			"name": "update",
+			"url": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/json",
+					"type": "text"
+				},
+				{
+					"key": "x-api-key",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2",
+					"type": "text"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"value": "l8qeeu4oik",
+					"type": "text"
+				},
+				{
+					"key": "Authorization",
+					"value": "Bearer eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjdLQU1qbjRMUlNGU0VKSy1SZFkyclo0RHhXS0wyb0dtcnQzNEE0Rk5GNFkiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjI5NzU2NTI2LCJleHAiOjE2Mjk3NTgzMjYsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.ERzuOgvMDXubInLwD0rZKbdLbKA3B3gLkYb2aZHzTE0yuiPIYLcULCD50sdaE_4wAkba_3x4jbGIUa669Ejq-6OaLYpz9On-OJYer_SGxD5iSSonJftVEw5w1NSCbQ99B3ScBAKnLWRxHwut07wXZvlAhv4X2-r0neapsyzoweUkiffOD2yD55HnduZ2adg8EP-zvYVWREdDn_tz-3xu1tc9KoMI8t-pI1UGMpX1dLd3SUYxKFjifQNmwndLhaeT_zU4tzF72DnCgzYFHmyCWxcDJ84zpRrBPHvsxAR42VWRt1TcFOeQpFvXkJFpTzc3L79tOz93dkjwOjvqTHXuzg",
+					"type": "text"
+				}
+			],
+			"method": "PUT",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"mwId\": 59,\n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2019-04-02 11:45\",\n        \"endDateTime\": \"2021-12-02 11:45\",\n        \"partnerName\": \"VISA\",\n        \"description\": \"KUB-12335\",\n        \"isActive\": true\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: Bearer eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjdLQU1qbjRMUlNGU0VKSy1SZFkyclo0RHhXS0wyb0dtcnQzNEE0Rk5GNFkiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjI5NzU2NTI2LCJleHAiOjE2Mjk3NTgzMjYsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.ERzuOgvMDXubInLwD0rZKbdLbKA3B3gLkYb2aZHzTE0yuiPIYLcULCD50sdaE_4wAkba_3x4jbGIUa669Ejq-6OaLYpz9On-OJYer_SGxD5iSSonJftVEw5w1NSCbQ99B3ScBAKnLWRxHwut07wXZvlAhv4X2-r0neapsyzoweUkiffOD2yD55HnduZ2adg8EP-zvYVWREdDn_tz-3xu1tc9KoMI8t-pI1UGMpX1dLd3SUYxKFjifQNmwndLhaeT_zU4tzF72DnCgzYFHmyCWxcDJ84zpRrBPHvsxAR42VWRt1TcFOeQpFvXkJFpTzc3L79tOz93dkjwOjvqTHXuzg\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "429815a4-b10f-44da-ac73-b2d68e566d1c",
+			"uid": "0-429815a4-b10f-44da-ac73-b2d68e566d1c",
+			"name": "disable",
+			"url": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/disable",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "l8qeeu4oik"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "Bearer eyJraWQiOiJFZ2ZTaUU0X0dSUnpDMDJUaGYzMm9aWk4yMlIxak9lc1J3dlFydjVjelVvIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlJXMGlxLVo3OHlyMExZZFdJYTltc1g0ei1nYVl5RG9yU2JyVnduZXlLNE0iLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNzExNDgyODA4LCJleHAiOjE3MTE0ODQ2MDgsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.OJIvO9OLmW6tZtlrInCkishaiiGGAjWE0G5QKYqruzStIoSh3ADOTgWzdwn2tNFFrC9h_dntaeDTLpNhI-Jjz0orzFWqcPn24rJQKjLsKAsOgjSAov7-12s50Ts_sIZ2NWrnOl481d_A_CRVB7Ap0IbjUB5j2fE-mM0N0H53V7jaOcJC7eM6zFQYJQCAgG9dum8RwmlGXedTWBziXXOlVpTWM13uju0r4rcDVmQCuZSD585VB-fH_UxYLI1AQQi33jDT6paA5xfc54K84TmtESpe4qbW0ecp0D95nYcc1FZoLzeMcV2cMwGtKxJ3CGZ-hQpNJcSa1LOuHZ1KKQxkqg"
+				},
+				{
+					"key": "X-HTTP-Method-Override",
+					"value": "PATCH",
+					"description": "",
+					"type": "default",
+					"enabled": true
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n       \"mwId\": 22,\n       \"description\": \"KUB-12335\"\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: Bearer eyJraWQiOiJFZ2ZTaUU0X0dSUnpDMDJUaGYzMm9aWk4yMlIxak9lc1J3dlFydjVjelVvIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlJXMGlxLVo3OHlyMExZZFdJYTltc1g0ei1nYVl5RG9yU2JyVnduZXlLNE0iLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNzExNDgyODA4LCJleHAiOjE3MTE0ODQ2MDgsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.OJIvO9OLmW6tZtlrInCkishaiiGGAjWE0G5QKYqruzStIoSh3ADOTgWzdwn2tNFFrC9h_dntaeDTLpNhI-Jjz0orzFWqcPn24rJQKjLsKAsOgjSAov7-12s50Ts_sIZ2NWrnOl481d_A_CRVB7Ap0IbjUB5j2fE-mM0N0H53V7jaOcJC7eM6zFQYJQCAgG9dum8RwmlGXedTWBziXXOlVpTWM13uju0r4rcDVmQCuZSD585VB-fH_UxYLI1AQQi33jDT6paA5xfc54K84TmtESpe4qbW0ecp0D95nYcc1FZoLzeMcV2cMwGtKxJ3CGZ-hQpNJcSa1LOuHZ1KKQxkqg\nX-HTTP-Method-Override: PATCH\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "4a187480-c653-47d7-b2ee-1b1795ff13a0",
+			"uid": "0-4a187480-c653-47d7-b2ee-1b1795ff13a0",
+			"name": "Create NV",
+			"url": "https://vpce-0fe5c4d1a964ef5f3-1qrs1drx.execute-api.us-east-1.vpce.amazonaws.com/PROD/v1/pymtprtl/apn/services/delivery/maintenancewindow",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "ocdqpfvzqj"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJraWQiOiJBcUFJWElHVl9ieTFOSS1nX1hpNVJZVXRxa053ZmhJb0h3SmVKRjM1NjAwIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkRLNkhDNXhOejlXV0xPZXRjbkFEb1FiZm1Pb3ctcEFLeGh0UEZicHBSS1kiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLndlc3Rlcm51bmlvbi5jb20vb2F1dGgyL2F1c3dhcWc3MzI0cmZrM1daNWQ2IiwiYXVkIjoiYXBpOi8vd3UtdXMtcHJvZCIsImlhdCI6MTYzNjUwOTAyOCwiZXhwIjoxNjM2NTEyNjI4LCJjaWQiOiIwb2EyMXdiOGYyYVpJeFg2WjVkNyIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdiOGYyYVpJeFg2WjVkNyJ9.ZIOp9KF_4qd7CJBgJQ01GIUgc9s_k4YzcXfuR5-zEF1FHGNHDa_BZtiqs2QVL7TypnC101qG5DRG_wkwQqgAWc9idte9C5erFDvOoBteqFGrS6DKVepm6KLbv07us5zaSSWqukSu-hKhTFigpgEfCX9vFu6VwAUTemDbFh_z1w_A3tQ6gchPCj_-Y-FvqaDecjnweq2tnYhNPeLfqUhBOimaAhogxZMRab472PVog0ayhAdCLAWa0hawJMhks45cslHBZ_jfVPaGcnho4d2mUld-5AlGMZnog0uX46igxUD2d_3Idyr0uSdp1wcJpLWOadUQKjij1efEgpV9a_AQLw"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"12345\",\n        \"idUser\": \"PAYOUT\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2021-11-09 11:45\",\n        \"endDateTime\": \"2021-11-10 11:45\",\n        \"partnerName\": \"VISA\",\n        \"deliveryService\": \"200\",\n        \"description\": \"KUB-12345\",\n        \"isActive\": false\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1\nx-apigw-api-id: ocdqpfvzqj\nAuthorization: eyJraWQiOiJBcUFJWElHVl9ieTFOSS1nX1hpNVJZVXRxa053ZmhJb0h3SmVKRjM1NjAwIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkRLNkhDNXhOejlXV0xPZXRjbkFEb1FiZm1Pb3ctcEFLeGh0UEZicHBSS1kiLCJpc3MiOiJodHRwczovL2xvZ2luLXVzLndlc3Rlcm51bmlvbi5jb20vb2F1dGgyL2F1c3dhcWc3MzI0cmZrM1daNWQ2IiwiYXVkIjoiYXBpOi8vd3UtdXMtcHJvZCIsImlhdCI6MTYzNjUwOTAyOCwiZXhwIjoxNjM2NTEyNjI4LCJjaWQiOiIwb2EyMXdiOGYyYVpJeFg2WjVkNyIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdiOGYyYVpJeFg2WjVkNyJ9.ZIOp9KF_4qd7CJBgJQ01GIUgc9s_k4YzcXfuR5-zEF1FHGNHDa_BZtiqs2QVL7TypnC101qG5DRG_wkwQqgAWc9idte9C5erFDvOoBteqFGrS6DKVepm6KLbv07us5zaSSWqukSu-hKhTFigpgEfCX9vFu6VwAUTemDbFh_z1w_A3tQ6gchPCj_-Y-FvqaDecjnweq2tnYhNPeLfqUhBOimaAhogxZMRab472PVog0ayhAdCLAWa0hawJMhks45cslHBZ_jfVPaGcnho4d2mUld-5AlGMZnog0uX46igxUD2d_3Idyr0uSdp1wcJpLWOadUQKjij1efEgpV9a_AQLw\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "5808dc3e-3a35-4104-b260-6a028a9f5125",
+			"uid": "0-5808dc3e-3a35-4104-b260-6a028a9f5125",
+			"name": "fetch f5",
+			"url": "https://api-pymt-apn.digitalnonprod.cloud.wuintranet.net/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "l8qeeu4oik"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6InBUTUtEOUkwRm5JTnBkU1JMMk9vOTFIWmtzbyIsInBpLmF0bSI6Iml6MW8ifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJKd0pqVVgyYXA1Ukpld3lRRnNnd2RPZXlTMjNSZWN4cnI5R3ZsMWM3MjVwV0JEIiwiYXVkIjoiYXBpOi8vd3UtdXMtZGV2Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYTQ2aWpqZzFuZjJCb1Q0MWQ3IiwiaWF0IjoxNjg5MzU5MzE1LCJjaWQiOiIwb2E0NmlqamcxbmYyQm9UNDFkNyIsImV4cCI6MTY4OTM2MjkxNX0.DotdOlX0TkjsXEG4MQ0vfsCNLOb3jGcPBzD-fp4YmuWKDOIps8ioUvCTyahTCtzN0blR2J-LZIiRl3M6Qw6UugnmeJnokaF0W0jSThgtmYyA0w_8plbO9qsjM89ZLo5S1IFUzs0UXIkhxku1xnUa_xWmn33hvcOTLlkSt61iIQ_h56aLlAyIjD2-wL_DO-UOwhDuU0mC-fRYkgz7CM6S1abtWGIXl_zyM2sdKWNTivzb6B_t75b0yD6oOUAlDf5ma6KieHzpe3DLaIZWNtR3QjBn7o8FegSwnB8QmVOHn_P0XMbotV9-j9_LsBuhT3sRTOHJFY8Yems5e-KqDht8vw"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"receiverCountryCode\": \"CU\",\n        \"partnerName\": \"ORBIT\",\n\t   \t\"startDateTime\": \"20-04-02 11:45\",\n\t\t\"endDateTime\": \"2021-12-02 11:45\"\n\n       \n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6InBUTUtEOUkwRm5JTnBkU1JMMk9vOTFIWmtzbyIsInBpLmF0bSI6Iml6MW8ifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJKd0pqVVgyYXA1Ukpld3lRRnNnd2RPZXlTMjNSZWN4cnI5R3ZsMWM3MjVwV0JEIiwiYXVkIjoiYXBpOi8vd3UtdXMtZGV2Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYTQ2aWpqZzFuZjJCb1Q0MWQ3IiwiaWF0IjoxNjg5MzU5MzE1LCJjaWQiOiIwb2E0NmlqamcxbmYyQm9UNDFkNyIsImV4cCI6MTY4OTM2MjkxNX0.DotdOlX0TkjsXEG4MQ0vfsCNLOb3jGcPBzD-fp4YmuWKDOIps8ioUvCTyahTCtzN0blR2J-LZIiRl3M6Qw6UugnmeJnokaF0W0jSThgtmYyA0w_8plbO9qsjM89ZLo5S1IFUzs0UXIkhxku1xnUa_xWmn33hvcOTLlkSt61iIQ_h56aLlAyIjD2-wL_DO-UOwhDuU0mC-fRYkgz7CM6S1abtWGIXl_zyM2sdKWNTivzb6B_t75b0yD6oOUAlDf5ma6KieHzpe3DLaIZWNtR3QjBn7o8FegSwnB8QmVOHn_P0XMbotV9-j9_LsBuhT3sRTOHJFY8Yems5e-KqDht8vw\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "58bee56e-4f98-4812-b56f-d711decf87b1",
+			"uid": "0-58bee56e-4f98-4812-b56f-d711decf87b1",
+			"name": "uat nv",
+			"url": "https://vpce-0fe5c4d1a964ef5f3-1qrs1drx.execute-api.us-east-1.vpce.amazonaws.com/UAT/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/json",
+					"type": "text"
+				},
+				{
+					"key": "x-api-key",
+					"value": "mGx1FSmau15i7xmorQ4l41HbtiGA2Ozl1GSjAIGj",
+					"type": "text"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"value": "jsuzrxposg",
+					"type": "text"
+				},
+				{
+					"key": "Authorization",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6InI1aVNGTFRDa3A1akpxMEhVR1lrUnZxcjgzUSIsInBpLmF0bSI6InFuY3oifQ.eyJpc3MiOiJodHRwczovL3NpZ25pbi11cy11YXQud2VzdGVybnVuaW9uLmNvbSIsImF1ZCI6ImFwaTovL3d1LXVzLXVhdCIsImp0aSI6ImJTWXJVUEQxSTJJUE1XOTdGZlFWT1pabGtSM3Q1UFFrbk4zTldER05ONFJvUG8iLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWUwb3NrNXVBaWNyazQxZDciLCJpYXQiOjE3MDQzOTkxMTQsImNpZCI6IjBvYTFlMG9zazV1QWljcms0MWQ3IiwiZXhwIjoxNzA0NDAyNzE0fQ.h5UzPyKJ29lsDoR-OzPJmA4Nc38YxxPfZj_DETCucKd857dBa2n8T-YtfBTjEYW5BDPS96awNRQGC0rmGKE7hAikbb_2OS0Pjmtxclm-3_xIReG7TG16TFEKdurmXtBT0eDPNoBA4WODF6HvZwFTlMyuAxZGXkdazYCDFuRIMz5N1o3XX5DGhDWwB8085PFxg9GpMTP5LLUyAxJ6QoMx-f9Ru9M1ThFFSdU_Mebw106t_jwY6eDQimBxq1Tk3LohdVwv9tOTMSV-5M2SNygMyjwC_RnecMHOlaoYbeXj_hT1esMJOkd2DfNr8HvTeah7Z6OIKOL1kUAoNoX7sk5gSw",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "ac4cf105-7d04-4475-b548-ef4a58e19a6d",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2026-12-06 11:45\",\n        \"endDateTime\": \"2026-12-07 11:45\",\n        \"partnerName\": \"VISA\",\n        \"description\": \"KUB-12335\",\n        \"isActive\": true\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: mGx1FSmau15i7xmorQ4l41HbtiGA2Ozl1GSjAIGj\nx-apigw-api-id: jsuzrxposg\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6InI1aVNGTFRDa3A1akpxMEhVR1lrUnZxcjgzUSIsInBpLmF0bSI6InFuY3oifQ.eyJpc3MiOiJodHRwczovL3NpZ25pbi11cy11YXQud2VzdGVybnVuaW9uLmNvbSIsImF1ZCI6ImFwaTovL3d1LXVzLXVhdCIsImp0aSI6ImJTWXJVUEQxSTJJUE1XOTdGZlFWT1pabGtSM3Q1UFFrbk4zTldER05ONFJvUG8iLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWUwb3NrNXVBaWNyazQxZDciLCJpYXQiOjE3MDQzOTkxMTQsImNpZCI6IjBvYTFlMG9zazV1QWljcms0MWQ3IiwiZXhwIjoxNzA0NDAyNzE0fQ.h5UzPyKJ29lsDoR-OzPJmA4Nc38YxxPfZj_DETCucKd857dBa2n8T-YtfBTjEYW5BDPS96awNRQGC0rmGKE7hAikbb_2OS0Pjmtxclm-3_xIReG7TG16TFEKdurmXtBT0eDPNoBA4WODF6HvZwFTlMyuAxZGXkdazYCDFuRIMz5N1o3XX5DGhDWwB8085PFxg9GpMTP5LLUyAxJ6QoMx-f9Ru9M1ThFFSdU_Mebw106t_jwY6eDQimBxq1Tk3LohdVwv9tOTMSV-5M2SNygMyjwC_RnecMHOlaoYbeXj_hT1esMJOkd2DfNr8HvTeah7Z6OIKOL1kUAoNoX7sk5gSw\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "6b4aafd4-2d55-4c55-bd74-6f54253f9725",
+			"uid": "0-6b4aafd4-2d55-4c55-bd74-6f54253f9725",
+			"name": "qa eks",
+			"url": "https://apnse-maintenancewindow-service-payments-apps-qa.kubesvcs.digitalnonprod.awswuintranet.net/v1/pymtprtl/apn/services/delivery/maintenancewindow/disable",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content_Type",
+					"type": "text",
+					"value": ""
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "03q02kqzf3"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "Bearer eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjZhSWhHVkt0azBsRU9aRDk2VlRYRndjbFM1b19zY3dxSng3bUV0Rjk3aGsiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjMxMTE1MDk5LCJleHAiOjE2MzExMTY4OTksImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.H8ZmThcj_x8gI8zEqgIZ8I5c7Ws6jemoMJCm9I8yi2eK_I5XE3iZKRi-fIkOaVkyRBqJv-GnQ0O0_vuViWWLvHQ7JLMUREoB85ALuuqHxhleoouV-0RYz4SmRtZVxwm0mu_TYiROfGBZN25vbd4Y3hcflplFtbIYUIPQOkah77PoqpNxlV6IvT_ZLdJn6R35-ihXFft800NjkrJJSWnbaxqMAioxKuviG20Jmyr2V3uOP5fyV9AYfMc2uukw6_e7AzmCx2w3v6tk2FMD4yXgWXfwZhdxeBTIZmPgDgZT2RJ-RWfhAQE7P5h-KfIqPIbFJXCtLMBKHukxfjteYhf2vw"
+				},
+				{
+					"key": "X-HTTP-Method-Override",
+					"value": "PATCH",
+					"description": "",
+					"type": "default",
+					"enabled": true
+				}
+			],
+			"method": "PATCH",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "f1623ef0-59ec-4649-90af-c210a9228150",
+			"responses_order": [],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"content-type": true
+				}
+			},
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n  \"contextTransaction\": {\n    \"idTx\": \"string\",\n    \"idUser\": \"string\"\n  },\n  \"data\": {\n        \"mwId\": 6,\n        \n        \"description\": \"some try\"\n        \n    },\n  \"attributes\": [\n    {\n      \"name\": \"string\",\n      \"value\": \"string\"\n    }\n  ]\n}",
+			"headers": "Content_Type: \nx-api-key: yylVKgd1jG41patGX5YOS3Rs5bdMy2sZ7gD9Vcvk\nx-apigw-api-id: 03q02kqzf3\nAuthorization: Bearer eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULjZhSWhHVkt0azBsRU9aRDk2VlRYRndjbFM1b19zY3dxSng3bUV0Rjk3aGsiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjMxMTE1MDk5LCJleHAiOjE2MzExMTY4OTksImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.H8ZmThcj_x8gI8zEqgIZ8I5c7Ws6jemoMJCm9I8yi2eK_I5XE3iZKRi-fIkOaVkyRBqJv-GnQ0O0_vuViWWLvHQ7JLMUREoB85ALuuqHxhleoouV-0RYz4SmRtZVxwm0mu_TYiROfGBZN25vbd4Y3hcflplFtbIYUIPQOkah77PoqpNxlV6IvT_ZLdJn6R35-ihXFft800NjkrJJSWnbaxqMAioxKuviG20Jmyr2V3uOP5fyV9AYfMc2uukw6_e7AzmCx2w3v6tk2FMD4yXgWXfwZhdxeBTIZmPgDgZT2RJ-RWfhAQE7P5h-KfIqPIbFJXCtLMBKHukxfjteYhf2vw\nX-HTTP-Method-Override: PATCH\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "a4280c7a-fc3d-4f76-b9e7-4ff7de596b99",
+			"uid": "0-a4280c7a-fc3d-4f76-b9e7-4ff7de596b99",
+			"name": "fetch oh",
+			"url": "https://vpce-003fb17e40d9a312b-jmq52a0d.execute-api.us-east-2.vpce.amazonaws.com/PROD/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "1qcrcvf8hf"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoiR3RUMnNUWlhSaVhIQ0I4cDZyUEdLbGlWS1Z2QlJFUDdwMjJNbU9DenV5enFoRCIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4NDU2OSwiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3ODgxNjl9.Lja6a_H4sUTb-YIy3760erDzqZVuRR84o1ZSehDvSgdKIuyVrZrXCP9KwahquwlbsOqYBmVLjy1_FFNlX9xLUKAz8xVs0ZGmU-hFZ-qIWD26f145A5lErAxAkNoXIiNOXAOu39kVGqO0RTB8mw_ChXYGu0sms0EAFFujzAdRNEWKUUez3M5aWMlhXYMqT5C_aV-32D8h9baRViavN2iNwDBN1TwtmC_3K_eyNaNcqx-v-Uzb1J1jQbNAi68E5Ol_IuZlfTghCzBOWYKKYLrcItf7V-1kEcR_dQ3HxxVL103lIsYg9dh58QUgj8ZGRlT623hlPT1zEm0En9IpXFLIAQ"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"receiverCountryCode\": \"BO\",\n        \"partnerName\": \"BANCOGANADERO\",\n\t   \t\"startDateTime\": \"2018-04-02 11:45\",\n\t\t\"endDateTime\": \"2023-12-02 11:45\"\n\n       \n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1\nx-apigw-api-id: 1qcrcvf8hf\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoiR3RUMnNUWlhSaVhIQ0I4cDZyUEdLbGlWS1Z2QlJFUDdwMjJNbU9DenV5enFoRCIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4NDU2OSwiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3ODgxNjl9.Lja6a_H4sUTb-YIy3760erDzqZVuRR84o1ZSehDvSgdKIuyVrZrXCP9KwahquwlbsOqYBmVLjy1_FFNlX9xLUKAz8xVs0ZGmU-hFZ-qIWD26f145A5lErAxAkNoXIiNOXAOu39kVGqO0RTB8mw_ChXYGu0sms0EAFFujzAdRNEWKUUez3M5aWMlhXYMqT5C_aV-32D8h9baRViavN2iNwDBN1TwtmC_3K_eyNaNcqx-v-Uzb1J1jQbNAi68E5Ol_IuZlfTghCzBOWYKKYLrcItf7V-1kEcR_dQ3HxxVL103lIsYg9dh58QUgj8ZGRlT623hlPT1zEm0En9IpXFLIAQ\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "bde373b6-cefb-4380-96ba-ef2833d12ead",
+			"uid": "0-bde373b6-cefb-4380-96ba-ef2833d12ead",
+			"name": "create",
+			"url": "https://vpce-01924c9296cee97f6-wujbd1oh.execute-api.us-east-1.vpce.amazonaws.com/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"value": "application/json",
+					"type": "text"
+				},
+				{
+					"key": "x-api-key",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2",
+					"type": "text"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"value": "l8qeeu4oik",
+					"type": "text"
+				},
+				{
+					"key": "Authorization",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IktkREFkemc2aDlaWUllaEhPQ1ZqZGViRG9tcyIsInBpLmF0bSI6Iml6MW8ifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJpV1UyeUhBUmxDRlNZY3I1Y3JaV1hUcDNBSER4eHUzSmI4ZThZaWhGM25EZjh6IiwiYXVkIjoiYXBpOi8vd3UtdXMtZGV2Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYTFhb28wam1ma2JPWkZZMWQ3IiwiaWF0IjoxNjk3MTQ0NjA5LCJjaWQiOiIwb2ExYW9vMGptZmtiT1pGWTFkNyIsImV4cCI6MTY5NzE0ODIwOX0.I7ZWRkO_cZteYks9DmxhxkNCiyrROqWHLTKLk7YnfD6cotDoJldQ4HnzDN6ZfZR8qV0foHLJg_CB2EOr7Z0vRELsyWKdY57hq4iGGJgHWUmkUpWFhsdeIZbakcWZaig4mVbe8KPBHyHOham1dHRm7NUPL6nO3IgadILP4nFXomXlUfCl0ZDXJ8GaIO6dU49DtGzp3vg0aVKJldTpjyxLHbRkjLnYPQ8_7eUUUuti_OcWJ5G2BVZrUH_UQyc7QpKY42ezECfQlOpXWivIlvcx83H13x_83GjQhMHTKfiVrrhDNyErRJcSRnZEmDzG_ipSW186uk_M3nA2ZvQu0RsXBg",
+					"type": "text"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"12345\",\n        \"idUser\": \"PAYOUT\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2021-11-03 11:45\",\n        \"endDateTime\": \"2021-11-04 11:45\",\n        \"partnerName\": \"VISA\",\n        \"deliveryService\": \"200\",\n        \"description\": \"KUB-12335\",\n        \"isActive\": false\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6IktkREFkemc2aDlaWUllaEhPQ1ZqZGViRG9tcyIsInBpLmF0bSI6Iml6MW8ifQ.eyJpc3MiOiJodHRwczovL3BpbmdmZWRlcmF0ZS5kZXYtd3UudXMxLnBpbmcuY2xvdWQiLCJqdGkiOiJpV1UyeUhBUmxDRlNZY3I1Y3JaV1hUcDNBSER4eHUzSmI4ZThZaWhGM25EZjh6IiwiYXVkIjoiYXBpOi8vd3UtdXMtZGV2Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYTFhb28wam1ma2JPWkZZMWQ3IiwiaWF0IjoxNjk3MTQ0NjA5LCJjaWQiOiIwb2ExYW9vMGptZmtiT1pGWTFkNyIsImV4cCI6MTY5NzE0ODIwOX0.I7ZWRkO_cZteYks9DmxhxkNCiyrROqWHLTKLk7YnfD6cotDoJldQ4HnzDN6ZfZR8qV0foHLJg_CB2EOr7Z0vRELsyWKdY57hq4iGGJgHWUmkUpWFhsdeIZbakcWZaig4mVbe8KPBHyHOham1dHRm7NUPL6nO3IgadILP4nFXomXlUfCl0ZDXJ8GaIO6dU49DtGzp3vg0aVKJldTpjyxLHbRkjLnYPQ8_7eUUUuti_OcWJ5G2BVZrUH_UQyc7QpKY42ezECfQlOpXWivIlvcx83H13x_83GjQhMHTKfiVrrhDNyErRJcSRnZEmDzG_ipSW186uk_M3nA2ZvQu0RsXBg\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "c3618d5b-f3e6-4ddc-a5cc-19a488fd320e",
+			"uid": "0-c3618d5b-f3e6-4ddc-a5cc-19a488fd320e",
+			"name": "uat oh",
+			"url": "https://vpce-003fb17e40d9a312b-jmq52a0d.execute-api.us-east-2.vpce.amazonaws.com/UAT/v1/pymtprtl/apn/services/delivery/maintenancewindow/",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "mGx1FSmau15i7xmorQ4l41HbtiGA2Ozl1GSjAIGj"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "w41ekvwag8"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6InV5a2dsMlJDbi1LRGxBZ3E1Ul9IUEtmdE9iSSIsInBpLmF0bSI6InFuY3oifQ.eyJpc3MiOiJodHRwczovL3NpZ25pbi11cy11YXQud2VzdGVybnVuaW9uLmNvbSIsImF1ZCI6ImFwaTovL3d1LXVzLXVhdCIsImp0aSI6ImZZSFI2cUpxTGpHTmJaQlBPTE0xbzJWRWRzbmVWYUZsdWdUcDlOM3lFUmlDdmsiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWUwb3NrNXVBaWNyazQxZDciLCJpYXQiOjE2OTc0ODMxODMsImNpZCI6IjBvYTFlMG9zazV1QWljcms0MWQ3IiwiZXhwIjoxNjk3NDg2NzgzfQ.Oa8mvLwhxwRVC6GVPlXEF005RuSC6Q5fbL8xAFRqh71i7FbvSn76qT68svttW4wvpBP2F5qvJnzBXtKzdE737u67VhDUEoENzyiLX5xEEkSXhwibIXlNWigBFaYVnp8luAXg03rWJp9MhLYjl7uu9U4JrGTSUsxOgdhypa4nyUDsHjjQqnjaElq3vhQk3K_hRa2pPmmfIvEElIqhAwciZJs2DfixZkcYQ_MG8r2P1rOnxTI5QZtYOido5gcHYOYz3AidDDnHUdGJcbfpLd1DonKF8Ib_jIi0p-FfYnjUOLMqNWvSnlk5IjTL26WsA2-6I7G_vectjEin35ddJiYnRg"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "ac4cf105-7d04-4475-b548-ef4a58e19a6d",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"TH\",\n        \"startDateTime\": \"2023-12-04 11:45\",\n        \"endDateTime\": \"2023-12-05 11:45\",\n        \"partnerName\": \"VISA\",\n        \"description\": \"KUB-12335\",\n        \"isActive\": true\n    },\n    \"attributes\": [\n        {\n            \"name\": \"string\",\n            \"value\": \"string\"\n        }\n    ]\n}",
+			"headers": "Content-Type: application/json\nx-api-key: mGx1FSmau15i7xmorQ4l41HbtiGA2Ozl1GSjAIGj\nx-apigw-api-id: w41ekvwag8\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6InV5a2dsMlJDbi1LRGxBZ3E1Ul9IUEtmdE9iSSIsInBpLmF0bSI6InFuY3oifQ.eyJpc3MiOiJodHRwczovL3NpZ25pbi11cy11YXQud2VzdGVybnVuaW9uLmNvbSIsImF1ZCI6ImFwaTovL3d1LXVzLXVhdCIsImp0aSI6ImZZSFI2cUpxTGpHTmJaQlBPTE0xbzJWRWRzbmVWYUZsdWdUcDlOM3lFUmlDdmsiLCJzY3AiOlsicHltdHBydGwiXSwic3ViIjoiMG9hMWUwb3NrNXVBaWNyazQxZDciLCJpYXQiOjE2OTc0ODMxODMsImNpZCI6IjBvYTFlMG9zazV1QWljcms0MWQ3IiwiZXhwIjoxNjk3NDg2NzgzfQ.Oa8mvLwhxwRVC6GVPlXEF005RuSC6Q5fbL8xAFRqh71i7FbvSn76qT68svttW4wvpBP2F5qvJnzBXtKzdE737u67VhDUEoENzyiLX5xEEkSXhwibIXlNWigBFaYVnp8luAXg03rWJp9MhLYjl7uu9U4JrGTSUsxOgdhypa4nyUDsHjjQqnjaElq3vhQk3K_hRa2pPmmfIvEElIqhAwciZJs2DfixZkcYQ_MG8r2P1rOnxTI5QZtYOido5gcHYOYz3AidDDnHUdGJcbfpLd1DonKF8Ib_jIi0p-FfYnjUOLMqNWvSnlk5IjTL26WsA2-6I7G_vectjEin35ddJiYnRg\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "e2c33578-ce35-46cd-a870-cfc929144849",
+			"uid": "0-e2c33578-ce35-46cd-a870-cfc929144849",
+			"name": "fetchnv",
+			"url": "https://vpce-0fe5c4d1a964ef5f3-1qrs1drx.execute-api.us-east-1.vpce.amazonaws.com/PROD/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "ocdqpfvzqj"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoic1lCSHBaMmxJcUpkcGRlY2IweEtxQkVsWEZRVnphR2R0dU94UnZnR1Jha3FoTSIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4ODY1MiwiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3OTIyNTJ9.m-RuaOrUGkoLsTtnOYdkiVZKBJq2yfAbhxK_3jdXXErtisWJCbOPBxOZplJT1Rfgw6SR_ffkh4ZNHwrNyTKHMmjEmEal7Skh878S9Ds5yLAnRGqNKJnjusAaWfM_RmPc1XiOKtfW6IeA-rlWNimuzYwsKd8iZHjPomDNZ-0Wr9PoJ1HPO2CSBFDckdXoqzIMCHf7CJ7E34AcCkLWqm-ZgBrMaZ4RGuVOB_1BERrFRglZ-fzc9iCGVZXjx_fOQajyFT96BaBPQ01OtsBv2v_b2G5PXK6waadZy9G5U2dU4hwiTBRpw4FsOzifPom0YdgnUHmlbrm6cCmWEueOAwrZJQ"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "9c9ccee7-d10d-4b1e-ade1-0bf1d7b480b7",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"12345\",\n        \"idUser\": \"PAYOUT\"\n    },\n     \"data\": {\n        \n        \"receiverCountryCode\": \"US\",\n        \"startDateTime\": \"2022-07-15 11:45\",\n        \"endDateTime\": \"2022-07-29 11:45\",\n        \"partnerName\": \"BOA\",\n        \"deliveryService\": \"500\",\n        \"isActive\": true\n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: MFPjOubThX1SaPE1bvYqR4EXiuXOG63laOxpZXd1\nx-apigw-api-id: ocdqpfvzqj\nAuthorization: eyJhbGciOiJSUzI1NiIsImtpZCI6IlVZRTFQbjNubUhBVUt2WTBVWFVybnZXSjlLYyIsInBpLmF0bSI6Im9ma2YifQ.eyJjbGllbnRfaWQiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlzcyI6Imh0dHBzOi8vc2lnbmluLXVzLndlc3Rlcm51bmlvbi5jb20iLCJhdWQiOiJhcGk6Ly93dS11cy1wcm9kIiwianRpIjoic1lCSHBaMmxJcUpkcGRlY2IweEtxQkVsWEZRVnphR2R0dU94UnZnR1Jha3FoTSIsInNjcCI6WyJweW10cHJ0bCJdLCJzdWIiOiIwb2EyMXdmamhmWXRZMmJoRDVkNyIsImlhdCI6MTY5Nzc4ODY1MiwiY2lkIjoiMG9hMjF3ZmpoZll0WTJiaEQ1ZDciLCJleHAiOjE2OTc3OTIyNTJ9.m-RuaOrUGkoLsTtnOYdkiVZKBJq2yfAbhxK_3jdXXErtisWJCbOPBxOZplJT1Rfgw6SR_ffkh4ZNHwrNyTKHMmjEmEal7Skh878S9Ds5yLAnRGqNKJnjusAaWfM_RmPc1XiOKtfW6IeA-rlWNimuzYwsKd8iZHjPomDNZ-0Wr9PoJ1HPO2CSBFDckdXoqzIMCHf7CJ7E34AcCkLWqm-ZgBrMaZ4RGuVOB_1BERrFRglZ-fzc9iCGVZXjx_fOQajyFT96BaBPQ01OtsBv2v_b2G5PXK6waadZy9G5U2dU4hwiTBRpw4FsOzifPom0YdgnUHmlbrm6cCmWEueOAwrZJQ\n",
+			"pathVariables": {}
+		},
+		{
+			"id": "f6477b10-a717-4ce6-84c5-353fd56dfced",
+			"uid": "0-f6477b10-a717-4ce6-84c5-353fd56dfced",
+			"name": "fetch f5 Copy",
+			"url": "https://api-pymt-apn.digitalnonprod.cloud.wuintranet.net/dev/v1/pymtprtl/apn/services/delivery/maintenancewindow/fetch",
+			"description": null,
+			"data": [],
+			"dataOptions": null,
+			"dataMode": "raw",
+			"headerData": [
+				{
+					"key": "Content-Type",
+					"type": "text",
+					"value": "application/json"
+				},
+				{
+					"key": "x-api-key",
+					"type": "text",
+					"value": "Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2"
+				},
+				{
+					"key": "x-apigw-api-id",
+					"type": "text",
+					"value": "l8qeeu4oik"
+				},
+				{
+					"key": "Authorization",
+					"type": "text",
+					"value": "eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULnFYRUFoMFlaS1RCeWFfQzVpcTZRVlpUTGRSUllPMGVCN2JldG1DSHVkTTAiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjMyNzczOTg3LCJleHAiOjE2MzI3NzU3ODcsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.cSMnFw9PeRpHUXRt3kfLcXx9cJTO-oyWlW_VPmiJy-RtHtxk8BMPe8BSNh86cQS_kggNRIc4baUycWcQI8zrHShlbsRbRMBDnMo8-FSrrvbbZZ70QhuEaBpJ5vpUOzL6RoQMvKW0HftW8exTF-NyXC0u7LGU47YzmAtZjQUElqBmjrKw6YnywAizS3bjKjkn6keUhAEl--k8nXS7YObnUyodOZ6eyRqY1_UxqxmB5B_aFSpxodum548OdByG-Ns6J786WEY2bKJWb0fRbm-Fsr4udes2Pl1xo2KzdCQjJ3YWuv7_SDtnCbbdlegnmLs1oizmZFAubX1pCBUA6qMgfA"
+				}
+			],
+			"method": "POST",
+			"pathVariableData": [],
+			"queryParams": [],
+			"auth": null,
+			"events": null,
+			"folder": "dd6822cd-63dc-4628-8238-85c0193bd910",
+			"responses_order": [],
+			"currentHelper": null,
+			"helperAttributes": null,
+			"collectionId": "38c3dfa8-d99a-4415-9a37-8f819035710b",
+			"rawModeData": "{\n    \"contextTransaction\": {\n        \"idTx\": \"string\",\n        \"idUser\": \"string\"\n    },\n     \"data\": {\n        \"receiverCountryCode\": \"US\",\n        \"partnerName\": \"VISA\",\n\t   \t\"startDateTime\": \"2018-04-02 11:45\",\n\t\t\"endDateTime\": \"2021-12-02 11:45\"\n\n       \n    }\n}",
+			"headers": "Content-Type: application/json\nx-api-key: Pqb9iFy4Hq3PJyNIcClZm1jlTzuYTTfG9TG7m8n2\nx-apigw-api-id: l8qeeu4oik\nAuthorization: eyJraWQiOiJ6UDRqSWR5dWljVnlKekx3cUFKYVdDYVNpOVUwY19uX3pqWDZ6QjFJSmRFIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULnFYRUFoMFlaS1RCeWFfQzVpcTZRVlpUTGRSUllPMGVCN2JldG1DSHVkTTAiLCJpc3MiOiJodHRwczovL3d1Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvYXVzeDFhaTltdHJSWFBST1kwaDciLCJhdWQiOiJhcGk6Ly9BUE4tZGV2IiwiaWF0IjoxNjMyNzczOTg3LCJleHAiOjE2MzI3NzU3ODcsImNpZCI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3Iiwic2NwIjpbInB5bXRwcnRsIl0sInN1YiI6IjBvYXgxYW5jbW5LVWJxdXJDMGg3In0.cSMnFw9PeRpHUXRt3kfLcXx9cJTO-oyWlW_VPmiJy-RtHtxk8BMPe8BSNh86cQS_kggNRIc4baUycWcQI8zrHShlbsRbRMBDnMo8-FSrrvbbZZ70QhuEaBpJ5vpUOzL6RoQMvKW0HftW8exTF-NyXC0u7LGU47YzmAtZjQUElqBmjrKw6YnywAizS3bjKjkn6keUhAEl--k8nXS7YObnUyodOZ6eyRqY1_UxqxmB5B_aFSpxodum548OdByG-Ns6J786WEY2bKJWb0fRbm-Fsr4udes2Pl1xo2KzdCQjJ3YWuv7_SDtnCbbdlegnmLs1oizmZFAubX1pCBUA6qMgfA\n",
+			"pathVariables": {}
+		}
+	]
+}
